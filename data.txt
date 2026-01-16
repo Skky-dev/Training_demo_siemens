@@ -1,2 +1,9 @@
 first demo file
 created in github repository
+
+learning command
+ls
+ls
+cat
+chown
+chmod
